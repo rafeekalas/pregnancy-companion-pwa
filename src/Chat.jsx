@@ -2,7 +2,7 @@ import React, { useState, useRef, useEffect } from "react";
 import { Send, Sparkles, AlertTriangle } from "lucide-react";
 
 // Use the deployed server URL here, or override it with an environment variable.
-const API_BASE = import.meta.env.VITE_CHAT_API_URL || "http://localhost:3001";
+const API_BASE = import.meta.env.VITE_CHAT_API_URL || "https://pregnancy-companion-pwa.onrender.com";
 const CHAT_TARGET = API_BASE;
 
 export default function Chat({ week }) {
