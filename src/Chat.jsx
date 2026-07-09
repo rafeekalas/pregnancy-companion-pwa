@@ -3,6 +3,7 @@ import { Send, Sparkles, AlertTriangle } from "lucide-react";
 
 // Use the deployed server URL here, or override it with an environment variable.
 const API_BASE = import.meta.env.VITE_CHAT_API_URL || "http://localhost:3001";
+const CHAT_TARGET = API_BASE;
 
 export default function Chat({ week }) {
   const [messages, setMessages] = useState([
@@ -59,6 +60,9 @@ export default function Chat({ week }) {
       </div>
 
       <div style={{ flex: 1, overflowY: "auto", display: "flex", flexDirection: "column", gap: 10, paddingBottom: 8 }}>
+        <div style={{ padding: "6px 12px", border: "1px solid #E5D9D2", borderRadius: 14, marginBottom: 10, fontSize: 12, color: "#5E4A3A", background: "#FCF4EE" }}>
+          Chat backend: {CHAT_TARGET}
+        </div>
         {messages.map((m, i) => (
           <div
             key={i}

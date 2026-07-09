@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: pregnancy-companion-chat
+    env: node
+    plan: free
+    rootDir: server
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: PROVIDER
+        value: openai
