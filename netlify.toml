@@ -1,0 +1,6 @@
+[build]
+  publish = "dist"
+  command = "npm run build"
+
+[context.production.environment]
+  VITE_CHAT_API_URL = "https://your-chat-backend-url"
